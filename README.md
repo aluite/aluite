@@ -202,10 +202,6 @@ An interactive command-line number guessing game written in Python.
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:302B63,100:0F0C29&height=120&section=footer" width="100%" />
 </p>
 
-<p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-</p>
-
 
 
 <div align="center">
