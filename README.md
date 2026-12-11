@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.png" width="100%" alt="ALUITE Cyberpunk Banner"/>
+</p>
+
 # 👾 Hey, I'm Aluite
 
 ### `Applied Informatics Student` · `Aspiring Software Developer`
