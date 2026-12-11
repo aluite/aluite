@@ -60,57 +60,49 @@ My goal is to become a skilled software developer and contribute to real-world p
 
 ## 🚀 Featured Projects
 
-\<p align="center">   \<i>Selected projects demonstrating my programming skills and technical growth.\</i> \</p>
+*Selected projects demonstrating my programming skills and technical growth.*
 
-\<table> \<tr> \<td width="50%" valign="top">
+---
 
 ### 🎮 Tetris — JavaFX
 
-A desktop implementation of the classic Tetris game, built with JavaFX.
+A desktop implementation of the classic Tetris game.
 
 - MVC architecture (Model–View–Controller)
 - Seven types of tetrominoes
 - Rotation, movement and collision detection
 - Automatic line clearing and score calculation
-- Game states: waiting, playing, paused and game over
-- Persistent game results and sound effects
-- Model and result-storage testing
+- Game states and persistent results
+- Sound effects and unit testing
 
-**Tech Stack**
+**Tech Stack:**
 
-
-\
-
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-5382A1?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
 [**↗ View Repository**](https://github.com/aluite/Tetris)
 
-\</td>
-\<td width="50%" valign="top">
+---
 
 ### 🧠 Floyd–Warshall Algorithm
 
 An implementation of the Floyd–Warshall algorithm for finding shortest paths between all pairs of graph vertices.
 
 - Directed and undirected graphs
-- Support for negative edge weights
+- Negative edge weights
 - Shortest-distance matrix calculation
 - Path reconstruction
 - Negative cycle detection
-- Handling unreachable vertices
-- 29 automated-style test checks
+- 29 test checks
 
-**Tech Stack**
+**Tech Stack:**
 
-\
-
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 [**↗ View Repository**](https://github.com/aluite/Alg_F-W)
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
+---
 
 ### 🧩 Sudoku Desktop Application
 
@@ -120,24 +112,23 @@ A graphical Sudoku puzzle game developed using Python and Tkinter.
 - Puzzle generation with a unique solution
 - Hint system and candidate numbers
 - Pencil notes mode
-- Real-time error highlighting
+- Error highlighting
 - Pause and game timer
-- Automatic game saving and loading
+- Automatic saving and loading
 - Light and dark themes
 
-**Tech Stack**
+**Tech Stack:**
 
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-306998?style=flat-square)
 
 [**↗ View Repository**](https://github.com/aluite/Sudocu)
 
-\</td>
-\<td width="50%" valign="top">
+---
 
 ### 🎯 Number Guessing Game
 
-A simple interactive command-line game written in Python.
+An interactive command-line number guessing game written in Python.
 
 - User-defined number range
 - Random number generation
@@ -145,22 +136,17 @@ A simple interactive command-line game written in Python.
 - Higher/lower hints
 - Attempt counter
 
-**Tech Stack**
+**Tech Stack:**
 
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 [**↗ View Repository**](https://github.com/aluite/ugadaika)
 
-\</td>
-\</tr>
-\</table>
-
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning, experimenting and building new things.\</i>
-\</p>
-
+<p align="center">
+  <i>Always learning, experimenting and building new things.</i>
+</p>
 
 ---
 
