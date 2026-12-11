@@ -154,12 +154,13 @@ An interactive command-line number guessing game written in Python.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub Statistics" />
-  <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
+
+![ALUITE GitHub Statistics](images/userstats.svg)
+
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aluite&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=BD93F9&currStreakLabel=00D4FF" width="70%" alt="GitHub Streak" />
+  <i>Code. Commit. Repeat.</i>
 </p>
 
 
