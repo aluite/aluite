@@ -69,16 +69,18 @@ Here are some of the areas I'm working on:
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=aluite&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=BD93F9&text_color=FFFFFF" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aluite&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+  <img src="./profile/stats.svg" height="180" alt="GitHub Statistics" />
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aluite&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=BD93F9&currStreakLabel=00D4FF" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=aluite&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=BD93F9&currStreakLabel=00D4FF" width="70%" alt="GitHub Streak" />
 </p>
+
 
 ---
 
