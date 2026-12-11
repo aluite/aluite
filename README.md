@@ -151,12 +151,15 @@ An interactive command-line number guessing game written in Python.
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-
-![ALUITE GitHub Statistics](images/userstats.svg)
-
+  <img
+    src="./images/userstats.svg"
+    alt="ALUITE GitHub Statistics"
+    width="750"
+  />
 </p>
 
 <p align="center">
