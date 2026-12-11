@@ -43,7 +43,7 @@ My goal is to become a skilled software developer and contribute to real-world p
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
 </p>
 
 ### Tools & Technologies
