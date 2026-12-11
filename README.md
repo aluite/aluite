@@ -1,13 +1,9 @@
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="ALUITE Cyberpunk Banner"/>
-</p>
-
 # 👾 Hey, I'm Aluite
 
 ### `Applied Informatics Student` · `Aspiring Software Developer`
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:00D4FF&height=200&section=header&text=ALUITE&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Building%20the%20future%20with%20code&descAlignY=55&descSize=18" width="100%" />
+  <img src="./assets/banner.png" width="100%" alt="ALUITE Cyberpunk Banner"/>
 </p>
 
 <p align="center">
