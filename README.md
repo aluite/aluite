@@ -60,16 +60,107 @@ My goal is to become a skilled software developer and contribute to real-world p
 
 ## 🚀 Featured Projects
 
-Here are some of the areas I'm working on:
+\<p align="center">   \<i>Selected projects demonstrating my programming skills and technical growth.\</i> \</p>
 
-| Project | Description | Technologies |
-|---|---|---|
-| Programming Labs | Programming fundamentals and problem-solving | C, C++ |
-| OOP Projects | Object-oriented programming and class design | C++ |
-| Database Projects | SQL queries and relational databases | PostgreSQL |
-| Personal Projects | Practical development and experiments | Various |
+\<table> \<tr> \<td width="50%" valign="top">
 
-*More projects coming soon...*
+### 🎮 Tetris — JavaFX
+
+A desktop implementation of the classic Tetris game, built with JavaFX.
+
+- MVC architecture (Model–View–Controller)
+- Seven types of tetrominoes
+- Rotation, movement and collision detection
+- Automatic line clearing and score calculation
+- Game states: waiting, playing, paused and game over
+- Persistent game results and sound effects
+- Model and result-storage testing
+
+**Tech Stack**
+
+
+\
+
+
+[**↗ View Repository**](https://github.com/aluite/Tetris)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🧠 Floyd–Warshall Algorithm
+
+An implementation of the Floyd–Warshall algorithm for finding shortest paths between all pairs of graph vertices.
+
+- Directed and undirected graphs
+- Support for negative edge weights
+- Shortest-distance matrix calculation
+- Path reconstruction
+- Negative cycle detection
+- Handling unreachable vertices
+- 29 automated-style test checks
+
+**Tech Stack**
+
+\
+
+
+[**↗ View Repository**](https://github.com/aluite/Alg_F-W)
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+### 🧩 Sudoku Desktop Application
+
+A graphical Sudoku puzzle game developed using Python and Tkinter.
+
+- Four difficulty levels
+- Puzzle generation with a unique solution
+- Hint system and candidate numbers
+- Pencil notes mode
+- Real-time error highlighting
+- Pause and game timer
+- Automatic game saving and loading
+- Light and dark themes
+
+**Tech Stack**
+
+\
+
+
+[**↗ View Repository**](https://github.com/aluite/Sudocu)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎯 Number Guessing Game
+
+A simple interactive command-line game written in Python.
+
+- User-defined number range
+- Random number generation
+- Interactive guessing process
+- Higher/lower hints
+- Attempt counter
+
+**Tech Stack**
+
+
+
+[**↗ View Repository**](https://github.com/aluite/ugadaika)
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<p align="center">
+&#x20; \<i>Always learning, experimenting and building new things.\</i>
+\</p>
+
 
 ---
 
