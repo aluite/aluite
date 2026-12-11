@@ -196,6 +196,10 @@ An interactive command-line number guessing game written in Python.
   </a>
 </p>
 
+<div align="center">
+  <img alt="Просмотры профиля" src="https://komarev.com/ghpvc/?username=aluite&style=flat-square&color=8B5CF6&label=views">
+</div>
+
 ---
 
 <p align="center">
@@ -203,10 +207,6 @@ An interactive command-line number guessing game written in Python.
 </p>
 
 
-
-<div align="center">
-  <img alt="Просмотры профиля" src="https://komarev.com/ghpvc/?username=aluite&style=flat-square&color=8B5CF6&label=views">
-</div>
 <p align="center">
   <i>"Great things are built one line of code at a time."</i>
 </p>
