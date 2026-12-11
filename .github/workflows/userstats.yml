@@ -1,0 +1,29 @@
+
+name: Update GitHub Statistics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate statistics
+        uses: cicirello/user-statistician@v1
+        with:
+          colors: '#0D1117 #30363D #00D4FF #BD93F9 #C9D1D9'
+          custom-title: 'ALUITE // GITHUB STATISTICS'
+          animated-language-chart: true
+          max-languages: 100
+          border-radius: 12
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
