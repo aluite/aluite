@@ -195,6 +195,9 @@ An interactive command-line number guessing game written in Python.
   <a href="https://github.com/aluite">
     <img src="https://img.shields.io/badge/GitHub-aluite-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://t.me/aluitee">
+    <img src="https://img.shields.io/badge/Telegram-aluitee-181717?style=for-the-badge&logo=telegram&logoColor=blue" />
+  </a>
 </p>
 
 ---
